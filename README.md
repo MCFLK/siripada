@@ -1,11 +1,11 @@
-<div align="center">
+# සිරිපාදේ 1600 · Sri Pada 1600
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+වර්ෂ 1600. ගිලීමලේ ගොවියෙක් වෙච්ච පුංචිරාල එක්ක, කැලේ, ගඟ, වැස්ස සහ යකඩ දම්වැල් පහු කරලා සිරිපතුල වඳින්න යන 3D web game එකක්.
 
-  <h1>Built with AI Studio</h2>
+A 3D browser game: walk with Punchirala, a farmer of Gilimale in the year 1600, through forest, river and storm to the footprint at the summit of Sri Pada.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+**Play:** https://pasi-lk.github.io/sripada1600/
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Works on phones and computers. No download, no account.
 
-</div>
+Made with Three.js, with help from Claude. Sinhala voices are AI voices (ElevenLabs).
